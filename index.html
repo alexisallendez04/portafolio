@@ -30,8 +30,18 @@
   <link rel="stylesheet" href="css/components/header.css">
   <link rel="stylesheet" href="css/components/projects.css">
   <link rel="stylesheet" href="css/components/footer.css">
+  <link rel="stylesheet" href="css/components/animations.css">
 
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+    // "js" activa las mejoras con JS. "motion" oculta lo que se anima hasta que
+    // js/modules/animations.js lo muestre; si ese módulo no carga en 3 s, se quita.
+    (function (d) {
+      d.classList.add('js');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      d.classList.add('motion');
+      setTimeout(function () { if (!d.classList.contains('motion-ready')) d.classList.remove('motion'); }, 3000);
+    })(document.documentElement);
+  </script>
   <script type="module" src="js/main.js"></script>
 
   <!-- Datos estructurados para Google -->
@@ -102,12 +112,14 @@
 
     <!-- ============ HERO ============ -->
     <section id="inicio" class="container hero">
-      <p class="eyebrow">Diseño y desarrollo web · San Luis, Argentina</p>
-      <h1 class="hero-title">Webs para profesionales y negocios que convierten visitas en consultas.</h1>
-      <p class="hero-lead">Instagram te da visibilidad; la web te da confianza. Diseño la página que aparece cuando te buscan en Google, se ve bien en el celular y lleva a tu cliente directo a tu WhatsApp.</p>
-      <div class="actions">
-        <a class="btn btn-dark" data-wa="Hola Alexis, quiero una web para mi negocio" href="https://wa.me/542664022762">Contame de tu negocio</a>
-        <a class="btn btn-outline" href="#revision">Revisión gratis de tu web</a>
+      <div class="hero-main">
+        <p class="eyebrow">Diseño y desarrollo web · San Luis, Argentina</p>
+        <h1 class="hero-title">Webs para profesionales y negocios que convierten visitas en consultas.</h1>
+        <p class="hero-lead">Instagram te da visibilidad; la web te da confianza. Diseño la página que aparece cuando te buscan en Google, se ve bien en el celular y lleva a tu cliente directo a tu WhatsApp.</p>
+        <div class="actions">
+          <a class="btn btn-dark" data-wa="Hola Alexis, quiero una web para mi negocio" href="https://wa.me/542664022762">Contame de tu negocio</a>
+          <a class="btn btn-outline" href="#revision">Revisión gratis de tu web</a>
+        </div>
       </div>
 
       <dl class="stats">
@@ -264,10 +276,10 @@
         <h2 class="h2">Cómo trabajo</h2>
         <p class="section-intro section-intro-block">Precio y plazo cerrados por escrito antes de empezar. Vos aportás tu experiencia; de lo técnico me ocupo yo.</p>
         <ol class="steps">
-          <li><span class="step-when">01 · Día 1</span><h3>Charla de 20 minutos</h3><p>Me contás a qué clientes querés llegar y qué consultas te interesan más.</p></li>
-          <li><span class="step-when">02 · Días 2–3</span><h3>Textos y estructura</h3><p>Escribo los textos pensando en lo que tu cliente busca en Google. Los revisás antes de diseñar.</p></li>
-          <li><span class="step-when">03 · Días 4–6</span><h3>Diseño y desarrollo</h3><p>Te mando un enlace para verla en tu celular y pedir cambios.</p></li>
-          <li><span class="step-when">04 · Día 7</span><h3>Publicación</h3><p>Dominio a tu nombre, Google Business configurado y 30 días de soporte.</p></li>
+          <li><span class="step-num">01</span><h3>Archivos y formulario</h3><p>Te comparto un Drive para que subas logo, fotos y todo lo que tengas, y un formulario para conocer tu negocio y lo que necesitás.</p></li>
+          <li><span class="step-num">02</span><h3>Investigación y competencia</h3><p>Analizo a tu competencia para encontrar en qué diferenciarte y cómo posicionarte frente a ella.</p></li>
+          <li><span class="step-num">03</span><h3>Diseño, desarrollo y cambios</h3><p>Diseño y armo tu web. Te paso un enlace para verla en tu celular y ajustamos lo que haga falta.</p></li>
+          <li><span class="step-num">04</span><h3>Publicación</h3><p>Sale online con el dominio a tu nombre y tu perfil de Google Business configurado.</p></li>
         </ol>
       </div>
     </section>

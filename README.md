@@ -14,6 +14,7 @@ css/
     header.css             cabecera y menú
     projects.css           sección Trabajos
     footer.css             pie y botón flotante de WhatsApp
+    animations.css         entrada del hero y aparición al hacer scroll
 js/
   main.js                  punto de entrada (importa los módulos)
   modules/
@@ -21,6 +22,7 @@ js/
     whatsapp.js            links y formulario a WhatsApp
     navigation.js          menú en celular
     projects.js            pestañas de Trabajos
+    animations.js          activa las animaciones (respeta "reducir movimiento")
 assets/
   img/
     projects/              capturas de cada trabajo (.webp, 1280 px de ancho)
