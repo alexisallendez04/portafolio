@@ -1,0 +1,53 @@
+/* =========================================================
+   Header — marca, menú y menú desplegable en celular
+   ========================================================= */
+
+.skip-link {
+  position: absolute; left: 16px; top: -100px; z-index: 100;
+  background: var(--ink); color: var(--white); padding: 12px 18px; border-radius: 8px;
+}
+.skip-link:focus { top: 16px; }
+
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(243, 244, 246, .92);
+  -webkit-backdrop-filter: saturate(160%) blur(10px);
+  backdrop-filter: saturate(160%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding-block: 18px;
+}
+.brand { display: flex; flex-direction: column; gap: 2px; text-decoration: none; }
+.brand-name { font-family: var(--serif); font-size: 22px; font-weight: 500; letter-spacing: -.01em; }
+.brand-tag { font-size: 12px; color: var(--ink-3); letter-spacing: .04em; }
+
+.site-nav { display: flex; align-items: center; gap: 28px; font-size: 15px; }
+.site-nav a:not(.btn) { text-decoration: none; }
+.site-nav a:not(.btn):hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.nav-toggle {
+  display: none;
+  width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer;
+  flex-direction: column; justify-content: center; align-items: center; gap: 6px;
+}
+.nav-toggle-bar { width: 22px; height: 2px; background: var(--ink); transition: transform .2s; }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:first-child { transform: translateY(4px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:last-child { transform: translateY(-4px) rotate(-45deg); }
+
+@media (max-width: 820px) {
+  .js .nav-toggle { display: flex; }
+  .js .site-nav {
+    position: absolute; inset: 100% 0 auto 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--bg); border-bottom: 1px solid var(--line);
+    padding: 8px var(--gutter) 24px;
+    display: none;
+  }
+  .js .site-nav.is-open { display: flex; }
+  .js .site-nav a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+  .js .site-nav .btn { margin-top: 16px; }
+  /* Sin JS: el menú se muestra en línea y hace wrap */
+  .site-nav { flex-wrap: wrap; gap: 16px; }
+}

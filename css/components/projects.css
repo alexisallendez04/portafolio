@@ -1,0 +1,57 @@
+/* =========================================================
+   Trabajos — lista de proyectos (pestañas) y casos
+   ========================================================= */
+
+.work { display: flex; flex-wrap: wrap; gap: 56px; }
+.work-list { flex: 1 1 340px; min-width: 0; border-top: 1px solid var(--dark-line); align-self: flex-start; }
+.work-list li { border-bottom: 1px solid var(--dark-line); }
+.work-tab {
+  display: flex; align-items: center; gap: 20px;
+  padding: 26px 8px; min-height: 44px;
+  color: var(--dark-faint); text-decoration: none;
+  transition: color .2s;
+}
+.work-tab:hover, .work-tab[aria-selected="true"] { color: var(--white); }
+.work-tab:focus-visible { outline-color: #93C5FD; }
+.work-num { width: 32px; font-size: 14px; color: var(--dark-faint); }
+.work-meta { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.work-name { font-family: var(--serif); font-size: clamp(24px, 2.4vw, 30px); letter-spacing: -.01em; line-height: 1.15; }
+.work-role { font-size: 14px; color: var(--dark-muted); }
+.work-arrow { font-size: 22px; transition: transform .2s; }
+.work-tab:hover .work-arrow, .work-tab[aria-selected="true"] .work-arrow { transform: translateX(4px); }
+
+.work-panels { flex: 999 1 560px; min-width: 0; }
+.case { display: flex; flex-direction: column; gap: 28px; }
+/* Sin JS se ven todos los casos uno debajo del otro */
+.case + .case { margin-top: 72px; padding-top: 72px; border-top: 1px solid var(--dark-line); }
+/* Con JS solo se ve el caso activo */
+.js .case[hidden] { display: none; }
+.js .case + .case { margin-top: 0; padding-top: 0; border-top: 0; }
+
+.case-shot { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--dark-line); background: #1A2530; }
+.browser-bar { display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: #E5E7EB; }
+.browser-bar span { width: 10px; height: 10px; border-radius: 50%; background: #B8BDC5; }
+.browser-bar em { margin-left: 12px; font-style: normal; font-size: 13px; color: var(--ink-3); background: var(--white); padding: 4px 12px; border-radius: 6px; }
+/* Las capturas están en assets/img/projects a 1280×608 */
+.case-shot img { width: 100%; aspect-ratio: 1280 / 608; object-fit: cover; object-position: top; }
+
+.case-title { font-family: var(--serif); font-weight: 400; font-size: 30px; color: var(--white); }
+.case-title span { color: var(--dark-muted); font-size: .7em; }
+.case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; }
+.case-grid h4 { font-size: 13px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--dark-faint); margin-bottom: 8px; }
+.case-grid p { font-size: 16px; line-height: 1.55; color: var(--dark-text); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 12px; }
+.chips li { border: 1px solid #3A424D; border-radius: 999px; padding: 8px 16px; font-size: 14px; color: var(--dark-text); }
+
+.quote { display: flex; flex-direction: column; gap: 10px; }
+.quote p { font-family: var(--serif); font-size: 24px; line-height: 1.35; color: var(--white); }
+.quote footer { font-size: 14px; color: var(--dark-muted); }
+
+.case-links { display: flex; flex-wrap: wrap; gap: 20px; }
+.case-links a { color: var(--white); font-weight: 500; }
+.case-links a:hover { color: var(--dark-text); }
+
+@media (max-width: 560px) {
+  .work-tab { padding: 22px 4px; gap: 14px; }
+}

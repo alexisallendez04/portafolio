@@ -1,0 +1,32 @@
+/* =========================================================
+   Variables — colores, tipografía y medidas
+   Editorial sobrio: serif en títulos, mucho aire, azul casi negro.
+   ========================================================= */
+
+:root {
+  /* Colores */
+  --ink: #0B0F14;          /* texto principal y fondos oscuros */
+  --ink-2: #374151;        /* texto secundario */
+  --ink-3: #4B5563;        /* etiquetas */
+  --bg: #F3F4F6;           /* fondo general */
+  --white: #FFFFFF;
+  --line: #D9DCE1;         /* bordes en fondo claro */
+  --dark-line: #2A313B;    /* bordes en fondo oscuro */
+  --dark-text: #E5E7EB;
+  --dark-muted: #AEB4BE;
+  --dark-faint: #7C8592;
+
+  /* Tipografía */
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Medidas */
+  --container: 1200px;
+  --gutter: 24px;
+  --section: clamp(72px, 10vw, 112px);
+  --radius: 14px;
+}
+
+@media (max-width: 560px) {
+  :root { --gutter: 16px; }
+}
