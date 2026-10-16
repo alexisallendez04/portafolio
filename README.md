@@ -27,7 +27,7 @@ assets/
   img/
     projects/              capturas de cada trabajo (.webp, 1280 px de ancho)
     icons/                 logo / favicon (logo.png)
-    profile/               foto personal (alexis.jpg, 840×1050)
+    profile/               foto personal (alexis.webp, 840×1050)
   fonts/  docs/  videos/
 ```
 
