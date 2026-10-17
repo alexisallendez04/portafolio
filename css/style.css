@@ -171,6 +171,7 @@
 .plan-featured { background: var(--ink); border-color: var(--ink); color: #F3F4F6; }
 .plan-featured .plan-kicker { color: var(--dark-muted); }
 .plan-featured ul { color: #D1D5DB; }
+.plans-note { margin-top: 24px; font-size: 14px; color: var(--ink-3); }
 
 /* ---------- Sobre mí ---------- */
 .about { display: flex; flex-wrap: wrap; gap: 64px; align-items: center; }
