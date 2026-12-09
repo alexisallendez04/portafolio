@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Demo privada: no se enlaza desde el portafolio y no aparece en buscadores -->
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>Kimba Bosque · Cabañas en Mar de las Pampas</title>
+  <meta name="description" content="Cabañas en el medio del bosque de Mar de las Pampas, a 6 cuadras del mar. Pileta semiolímpica, parrilla y gazebo privado, desayuno, bar y servicio de playa. Pet friendly." />
+  <meta name="theme-color" content="#2e3826" />
+  <meta property="og:title" content="Kimba Bosque · Cabañas en Mar de las Pampas" />
+  <meta property="og:description" content="Te abrimos las puertas. Cabañas en el medio del bosque, a 6 cuadras del mar." />
+  <meta property="og:type" content="website" />
+  <!-- Vista previa al compartir el link. Si cambia el dominio, actualizar esta URL. -->
+  <meta property="og:image" content="https://alexisallendez04.github.io/portafolio/propuestas/kimba-bosque/assets/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/img/hero-gazebos.webp" as="image" imagesrcset="assets/img/hero-gazebos-800.webp 1000w, assets/img/hero-gazebos.webp 2000w" imagesizes="100vw" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23c9d1a1'/%3E%3Cpath d='M16 6c6 5 6 15 0 20-6-5-6-15 0-20Z' fill='%23c17a5c'/%3E%3Cpath d='M16 10v16' stroke='%23c9d1a1' stroke-width='1.4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/styles.css?v=15" />
+</head>
+<body class="is-loading">
+
+  <!-- Puertas que se abren al cargar: "Te abrimos las puertas" -->
+  <div class="doors" aria-hidden="true">
+    <div class="doors__leaf doors__leaf--l"><span class="doors__knob"></span></div>
+    <div class="doors__leaf doors__leaf--r"><span class="doors__knob"></span></div>
+    <div class="doors__mark"><span class="logo-mask"></span><small>Mar de las Pampas</small></div>
+  </div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a href="#inicio" class="logo" aria-label="Kimba Bosque, inicio"><span class="logo-mask"></span><span class="logo__sub">Bosque</span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#nosotros" class="nav__link">Nosotros</a>
+      <a href="#cabanas" class="nav__link">Cabañas</a>
+      <a href="#servicios" class="nav__link">Servicios</a>
+      <a href="#novedades" class="nav__link">Novedades</a>
+      <a href="#contacto" class="nav__link">Contacto</a>
+    </nav>
+    <div class="header__actions">
+      <a href="https://www.instagram.com/kimbabosque/" class="icon-link hide-sm" target="_blank" rel="noopener" aria-label="Instagram de Kimba Bosque"><i data-icon="instagram"></i></a>
+      <a href="#reservas" class="pill magnetic"><span class="pill__roll">Consultar fechas</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menú">
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#cabanas">Cabañas</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#novedades">Novedades</a></li>
+        <li><a href="#testimonios">Experiencias</a></li>
+        <li><a href="#reservas">Reservas</a></li>
+      </ul>
+      <p class="menu__foot">Paseo 169 y Av. 5 · Mar de las Pampas<br /><a href="https://wa.me/5492255509383" target="_blank" rel="noopener">2255 50 9383</a></p>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <figure class="hero__media"><img src="assets/img/hero-gazebos.webp" srcset="assets/img/hero-gazebos-800.webp 1000w, assets/img/hero-gazebos.webp 2000w" sizes="100vw" alt="Gazebos iluminados de noche junto a la pileta, reflejados en el agua, con pinos detrás" width="2000" height="1335" fetchpriority="high" /></figure>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="leaves" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="kicker kicker--light hero__kicker"><i data-icon="map-pin"></i>Mar de las Pampas<span class="hide-sm">&nbsp;· En el medio del bosque</span></p>
+        <h1 class="hero__title">
+          <span class="line"><span>Te abrimos</span></span>
+          <span class="line"><span>las <em>puertas</em></span></span>
+        </h1>
+        <div class="hero__foot">
+          <p class="hero__lead">Cabañas rodeadas de pinos, a 6 cuadras del mar, con parrilla y gazebo privado frente a nuestra piscina gigante.</p>
+          <div class="hero__ctas">
+            <a href="#cabanas" class="btn btn--light magnetic"><span>Ver las cabañas</span><i data-icon="arrow-right"></i></a>
+            <a href="#reservas" class="btn btn--ghost"><span>Consultar fechas</span></a>
+          </div>
+        </div>
+        <ul class="hero__facts">
+          <li><i data-icon="waves-horizontal"></i><span><b>6 cuadras</b>del mar</span></li>
+          <li><i data-icon="waves-ladder"></i><span><b>Pileta</b>de 25 × 18 m</span></li>
+          <li><i data-icon="house"></i><span><b>Gazebo</b>y parrilla privados</span></li>
+          <li><i data-icon="paw-print"></i><span><b>Pet</b>friendly</span></li>
+        </ul>
+      </div>
+      <a href="#nosotros" class="scroll-cue" aria-label="Explorar">
+        <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="badgePath" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0" /></defs>
+          <text><textPath href="#badgePath">explorar · kimba bosque · desde 2000 · </textPath></text>
+        </svg>
+        <i data-icon="arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="about" id="nosotros">
+      <div class="container">
+        <p class="kicker">Bienvenidos a Kimba Bosque</p>
+        <p class="about__statement" data-scrub-words>Si estás buscando un lugar para descansar, rodeado de naturaleza, cerca de la playa, en una casa hecha con amor, Kimba Bosque es el lugar para vos.</p>
+
+        <div class="about__grid">
+          <figure class="about__img about__img--a" data-parallax="-8"><img src="assets/img/hero-kimba.webp" srcset="assets/img/hero-kimba-800.webp 1000w, assets/img/hero-kimba.webp 2000w" sizes="(max-width: 760px) 100vw, 40vw" alt="Casa de ladrillo de dos plantas de Kimba Bosque, con balcón de madera, galería y pinos" width="2000" height="1332" loading="lazy" style="object-position: 54% 50%" /></figure>
+          <div class="about__copy">
+            <h2 class="h-lg" data-split-words>Un complejo amplio, pensado para tu privacidad.</h2>
+            <p>Todas las cabañas tienen <strong>parrilla individual</strong> y un <strong>gazebo privado</strong> a orillas de nuestra piscina gigante. Este año además sumamos bar, servicio de playa y desayuno.</p>
+            <dl class="stats">
+              <div><dt>Cuadras al mar</dt><dd><span data-count="6">0</span></dd></div>
+              <div><dt>Metros de pileta</dt><dd><span data-count="25">0</span>×<span data-count="18">0</span></dd></div>
+              <div><dt>Abiertos desde</dt><dd><span data-count="2000" data-from="1980">0</span></dd></div>
+            </dl>
+          </div>
+          <figure class="about__img about__img--b" data-parallax="10"><img src="assets/img/pinos-800.webp" alt="Copas de pinos vistas desde abajo" width="800" height="533" loading="lazy" /></figure>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar"><span class="pillar__ico"><i data-icon="trees"></i></span><h3>Ideal para descansar</h3><p>En el medio del bosque vas a descubrir un lugar mágico.</p></li>
+          <li class="pillar"><span class="pillar__ico"><i data-icon="waves-horizontal"></i></span><h3>Cerca del mar</h3><p>A 6 cuadras te espera la inmensidad del mar.</p></li>
+          <li class="pillar"><span class="pillar__ico"><i data-icon="heart"></i></span><h3>Hechas con amor</h3><p>Un proyecto que nació en el año 2000 para compartir este lugar que tanto disfrutamos.</p></li>
+          <li class="pillar"><span class="pillar__ico pillar__ico--wag"><i data-icon="paw-print"></i></span><h3>Pet friendly</h3><p>Ellos aman venir y lo disfrutan tanto como nosotros.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPAMIENTO ============ -->
+    <section class="gear" id="equipamiento">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track"><span>Bosque</span><span class="marquee__dot"></span><span>Mar</span><span class="marquee__dot"></span><span>Pileta</span><span class="marquee__dot"></span><span>Parrilla</span><span class="marquee__dot"></span><span>Descanso</span><span class="marquee__dot"></span></div>
+      </div>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Equipamiento</p>
+            <h2 class="h-xl" data-split-words>Todas las cabañas cuentan con</h2>
+          </div>
+          <p class="section-head__aside">Llegás y está todo. Solo traé ganas de bajar un cambio.</p>
+        </div>
+        <ul class="gear__list">
+          <li class="gear__item"><i data-icon="utensils-crossed"></i><div><h3>Cocina completa</h3><p>Con vajilla para 6 personas.</p></div></li>
+          <li class="gear__item"><i data-icon="car"></i><div><h3>Cochera</h3><p>Individual y cubierta, en la puerta de tu cabaña.</p></div></li>
+          <li class="gear__item"><i data-icon="flame"></i><div><h3>Parrilla</h3><p>Cubierta. Para cocinar rico, llueva o no.</p></div></li>
+          <li class="gear__item"><i data-icon="tv"></i><div><h3>Smart TV</h3><p>Con plataformas de streaming incluidas.</p></div></li>
+          <li class="gear__item"><i data-icon="wifi"></i><div><h3>Wifi</h3><p>Gratis, de fibra óptica.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CABAÑAS ============ -->
+    <section class="cabins" id="cabanas">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Cabañas</p>
+            <h2 class="h-xl" data-split-words>Cuatro casas, cada una con su personalidad.</h2>
+          </div>
+          <div class="guests" role="group" aria-label="Cantidad de huéspedes">
+            <span class="guests__label">¿Cuántos vienen?</span>
+            <button type="button" class="guests__btn" data-step="-1" aria-label="Menos huéspedes"><i data-icon="minus"></i></button>
+            <output class="guests__n" id="guestsN" aria-live="polite">4</output>
+            <button type="button" class="guests__btn" data-step="1" aria-label="Más huéspedes"><i data-icon="plus"></i></button>
+          </div>
+        </div>
+        <div class="cabins__grid">
+          <ol class="cabins__list" id="cabinList" role="tablist" aria-label="Cabañas"></ol>
+          <article class="cabin" id="cabinPanel" role="tabpanel" aria-live="polite">
+            <div class="cabin__stage">
+              <div class="cabin__imgs" id="cabinImgs"></div>
+              <div class="cabin__dots" id="cabinDots"></div>
+              <span class="cabin__fit" id="cabinFit"></span>
+            </div>
+            <div class="cabin__body">
+              <p class="kicker" id="cabinKicker"></p>
+              <h3 class="cabin__name" id="cabinName"></h3>
+              <p class="cabin__lead" id="cabinLead"></p>
+              <ul class="cabin__facts" id="cabinFacts"></ul>
+              <div class="cabin__ctas">
+                <button type="button" class="btn btn--dark magnetic" id="cabinMore"><span>Ver la cabaña</span><i data-icon="arrow-up-right"></i></button>
+                <button type="button" class="btn btn--line" id="cabinBook"><span>Consultar por esta</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS / PILETA ============ -->
+    <section class="pool" id="servicios">
+      <div class="container pool__grid">
+        <div class="pool__copy">
+          <p class="kicker kicker--light">Servicios</p>
+          <h2 class="h-xl" data-split-words>Una pileta semiolímpica en el bosque.</h2>
+          <p>Mide 25 × 18 metros y tiene una vista única del atardecer. Cada cabaña tiene su gazebo privado a orillas del agua.</p>
+          <ul class="pool__list">
+            <li><i data-icon="sunset"></i>Atardeceres desde el agua</li>
+            <li><i data-icon="house"></i>Gazebo privado por cabaña</li>
+            <li><i data-icon="wine"></i>Bar con servicio en la pileta</li>
+          </ul>
+        </div>
+        <div class="pool__visual">
+          <figure class="pool__img" data-clip><img src="assets/img/pileta-aerea.webp" srcset="assets/img/pileta-aerea-800.webp 800w, assets/img/pileta-aerea.webp 1600w" sizes="(max-width: 760px) 100vw, 55vw" alt="Vista aérea de la pileta semiolímpica con gazebos y reposeras, rodeada de pinos" width="1600" height="900" loading="lazy" /></figure>
+          <svg class="pool__measure" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+            <path class="m-line" d="M10 285 H390" /><path class="m-tick" d="M10 278 V292 M390 278 V292" />
+            <path class="m-line" d="M385 10 V270" /><path class="m-tick" d="M378 10 H392 M378 270 H392" />
+          </svg>
+          <span class="pool__tag pool__tag--w">25 m</span>
+          <span class="pool__tag pool__tag--h">18 m</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOVEDADES ============ -->
+    <section class="news" id="novedades">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Novedades de esta temporada</p>
+            <h2 class="h-xl" data-split-words>Sumamos cosas para que no tengas que pensar en nada.</h2>
+          </div>
+        </div>
+        <ul class="news__grid">
+          <li class="ncard" data-tilt>
+            <figure><img src="assets/img/desayuno-800.webp" alt="Desayuno con café y medialunas" width="800" height="533" loading="lazy" /></figure>
+            <span class="ncard__new">Nuevo</span>
+            <div class="ncard__body"><i data-icon="coffee"></i><h3>Desayuno</h3><p>Te lo llevamos a la cabaña. Hecho con amor: súper abundante, rico y natural.</p></div>
+          </li>
+          <li class="ncard" data-tilt>
+            <figure><img src="assets/img/mar-800.webp" alt="Playa con médanos y el mar de fondo" width="800" height="533" loading="lazy" /></figure>
+            <span class="ncard__new">Nuevo</span>
+            <div class="ncard__body"><i data-icon="umbrella"></i><h3>Servicio de playa</h3><p>Mesa, sillas y sombrilla ya ubicadas en la playa. Vos solo llevá las ganas.</p></div>
+          </li>
+          <li class="ncard" data-tilt>
+            <figure><img src="assets/img/parrilla-800.webp" alt="Comida a la parrilla" width="800" height="533" loading="lazy" /></figure>
+            <span class="ncard__new">Nuevo</span>
+            <div class="ncard__body"><i data-icon="wine"></i><h3>Bar</h3><p>Servicio gastronómico y bebidas para disfrutar en la pileta.</p></div>
+          </li>
+          <li class="ncard ncard--plain">
+            <div class="ncard__body"><i data-icon="shirt"></i><h3>Lavandería</h3><p>Servicio opcional, para viajar liviano en estadías largas.</p><span class="ncard__opt">Opcional</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ A 6 CUADRAS ============ -->
+    <section class="walk" id="ubicacion">
+      <div class="container walk__grid">
+        <div>
+          <p class="kicker">Ubicación</p>
+          <h2 class="h-xl" data-split-words>Del bosque al mar en seis cuadras.</h2>
+          <p class="walk__lead">Estamos en Paseo 169 y Av. 5, en Mar de las Pampas. Salís caminando entre pinos y en minutos tenés los pies en la arena.</p>
+          <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=Paseo+169+y+Avenida+5,+Mar+de+las+Pampas" target="_blank" rel="noopener"><i data-icon="navigation"></i><span>Cómo llegar</span></a>
+        </div>
+        <div class="walk__map" aria-hidden="true">
+          <svg viewBox="0 0 520 360">
+            <g class="walk__trees"></g>
+            <path class="walk__sea" d="M0 300 C60 285 120 315 180 300 S300 285 360 300 S470 315 520 300 V360 H0Z" />
+            <path class="walk__sea walk__sea--2" d="M0 318 C60 305 120 330 180 318 S300 305 360 318 S470 330 520 318 V360 H0Z" />
+            <path class="walk__sand" d="M0 270 C120 262 260 280 520 266 V300 C470 315 360 286 300 300 S120 285 0 300Z" />
+            <path class="walk__route-bg" d="M110 92 C170 120 140 170 220 182 S330 200 340 250 S360 280 380 286" />
+            <path class="walk__route" d="M110 92 C170 120 140 170 220 182 S330 200 340 250 S360 280 380 286" />
+            <g class="walk__home" transform="translate(92 62)"><path d="M0 18 L18 2 L36 18 V40 H0Z" /><rect x="14" y="26" width="8" height="14" /></g>
+            <g class="walk__pin" transform="translate(380 286)"><circle r="7" /><circle r="16" class="walk__pulse" /></g>
+          </svg>
+          <ol class="walk__blocks">
+            <li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIOS ============ -->
+    <section class="quotes" id="testimonios">
+      <div class="container">
+        <p class="kicker kicker--light">Experiencias</p>
+        <div class="quotes__stage">
+          <span class="quotes__mark" aria-hidden="true"><i data-icon="quote"></i></span>
+          <figure class="quote is-on">
+            <blockquote>Un lugar único, en medio del bosque, rodeado de mucha naturaleza. Venimos hace 16 años y es muy satisfactorio ver cómo el complejo fue creciendo. Lo que más resalto es la tranquilidad, el aire fresco, la sombra de los árboles y despertarse con el sonido de los pajaritos.</blockquote>
+            <figcaption><span class="stars">★★★★★</span>Abril Valentina · Huésped hace 16 años</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>Buenísima atención, excelente trato. Me desconecté de todo, rodeado de verde. Bosque hermoso para recorrer y muy buena la pileta. Pasé unos días increíbles. Seguro que vuelvo.</blockquote>
+            <figcaption><span class="stars">★★★★★</span>Fabricio</figcaption>
+          </figure>
+        </div>
+        <div class="quotes__nav">
+          <button type="button" class="icon-btn" data-q="-1" aria-label="Experiencia anterior"><i data-icon="chevron-left"></i></button>
+          <span class="quotes__count" id="qCount">01 / 02</span>
+          <button type="button" class="icon-btn" data-q="1" aria-label="Experiencia siguiente"><i data-icon="chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVAS ============ -->
+    <section class="book" id="reservas">
+      <div class="container book__grid">
+        <div class="book__copy">
+          <p class="kicker">Reservas</p>
+          <h2 class="h-xl" data-split-words>Contanos cuándo venís.</h2>
+          <p class="book__lead">Completá tus fechas y te respondemos por WhatsApp con la disponibilidad y la tarifa.</p>
+          <ul class="rules">
+            <li><i data-icon="calendar-days"></i><div><strong>Temporada alta</strong><span>Estadía mínima de 7 noches.</span></div></li>
+            <li><i data-icon="sun"></i><div><strong>Recambio</strong><span>Sábados y domingos.</span></div></li>
+            <li><i data-icon="paw-print"></i><div><strong>Mascotas</strong><span>Bienvenidas. Avisanos cuando consultes.</span></div></li>
+          </ul>
+        </div>
+        <form class="book__form" id="book" novalidate>
+          <label class="select"><span>Cabaña</span>
+            <select id="bCabin"><option value="">Cualquiera que esté disponible</option></select>
+          </label>
+          <div class="grid-2">
+            <label class="field"><span>Llegada</span><input type="date" id="bIn" required /></label>
+            <label class="field"><span>Salida</span><input type="date" id="bOut" required /></label>
+          </div>
+          <p class="nights" id="bNights" aria-live="polite">Elegí las fechas para ver cuántas noches son.</p>
+          <div class="grid-2">
+            <div class="stepper"><span>Adultos</span><div><button type="button" data-s="bAdults" data-d="-1" aria-label="Menos adultos"><i data-icon="minus"></i></button><output id="bAdults">2</output><button type="button" data-s="bAdults" data-d="1" aria-label="Más adultos"><i data-icon="plus"></i></button></div></div>
+            <div class="stepper"><span>Menores</span><div><button type="button" data-s="bKids" data-d="-1" aria-label="Menos menores"><i data-icon="minus"></i></button><output id="bKids">0</output><button type="button" data-s="bKids" data-d="1" aria-label="Más menores"><i data-icon="plus"></i></button></div></div>
+          </div>
+          <label class="toggle"><input type="checkbox" id="bPet" /><span class="toggle__ui" aria-hidden="true"><i data-icon="paw-print"></i></span><span>Viajo con mascota</span></label>
+          <label class="field"><span>Tu nombre</span><input type="text" id="bName" autocomplete="name" /></label>
+          <button type="submit" class="btn btn--terra btn--block magnetic"><i data-icon="message-circle"></i><span>Consultar por WhatsApp</span></button>
+          <p class="msg" id="bMsg" aria-live="polite"></p>
+          <p class="book__alt">¿Preferís mail? Escribinos a <a class="u" href="mailto:kimbabosque@gmail.com">kimbabosque@gmail.com</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contacto">
+    <div class="container footer__cols">
+      <div><p class="kicker kicker--light">Dónde estamos</p><p>Paseo 169 y Av. 5<br />Mar de las Pampas</p></div>
+      <div><p class="kicker kicker--light">Contacto</p><p><a class="u" href="https://wa.me/5492255509383" target="_blank" rel="noopener">2255 50 9383</a><br /><a class="u" href="mailto:kimbabosque@gmail.com">kimbabosque@gmail.com</a></p></div>
+      <div><p class="kicker kicker--light">Reservas</p><p>Temporada alta: mínimo 7 noches<br />Recambio: sábados y domingos</p></div>
+      <div><p class="kicker kicker--light">Redes</p><p>¡Etiquetanos en tus fotos!<br /><a class="u" href="https://www.instagram.com/kimbabosque/" target="_blank" rel="noopener">@kimbabosque</a></p></div>
+    </div>
+    <div class="footer__big" aria-hidden="true"><span class="logo-mask"></span></div>
+    <div class="container footer__bottom"><span>© <span id="year">2026</span> Kimba Bosque · Mar de las Pampas</span><a class="u" href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+
+  <p class="demo-badge">Propuesta de rediseño · <a href="https://www.alexisallendez.com/" target="_blank" rel="noopener">Alexis Allendez</a></p>
+
+  <a class="wa-float" href="https://wa.me/5492255509383" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><i data-icon="message-circle"></i></a>
+
+  <!-- ============ FICHA DE CABAÑA ============ -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__scrim" data-close></div>
+    <aside class="drawer__panel" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="dTitle" tabindex="-1">
+      <button class="icon-btn drawer__close" data-close aria-label="Cerrar"><i data-icon="x"></i></button>
+      <div class="gallery" id="dGallery">
+        <div class="gallery__track" id="dTrack"></div>
+        <button type="button" class="icon-btn gallery__prev" aria-label="Foto anterior"><i data-icon="chevron-left"></i></button>
+        <button type="button" class="icon-btn gallery__next" aria-label="Foto siguiente"><i data-icon="chevron-right"></i></button>
+        <span class="gallery__count" id="dCount"></span>
+      </div>
+      <div class="drawer__body">
+        <p class="kicker" id="dKicker"></p>
+        <h3 id="dTitle"></h3>
+        <p class="drawer__lead" id="dLead"></p>
+        <ul class="cabin__facts" id="dFacts"></ul>
+        <h4>Lo que la hace especial</h4>
+        <ul class="ticks" id="dHigh"></ul>
+        <h4>Además, como todas</h4>
+        <ul class="chips"><li><i data-icon="utensils-crossed"></i>Cocina completa</li><li><i data-icon="car"></i>Cochera cubierta</li><li><i data-icon="flame"></i>Parrilla cubierta</li><li><i data-icon="tv"></i>Smart TV</li><li><i data-icon="wifi"></i>Wifi</li><li><i data-icon="house"></i>Gazebo en la pileta</li></ul>
+        <button class="btn btn--terra btn--block" id="dBook"><i data-icon="calendar-days"></i><span>Consultar fechas</span></button>
+      </div>
+    </aside>
+  </div>
+
+  <script src="assets/icons.js?v=15"></script>
+  <script src="assets/lib/gsap.min.js" defer></script>
+  <script src="assets/lib/ScrollTrigger.min.js" defer></script>
+  <script src="assets/lib/lenis.min.js" defer></script>
+  <script src="assets/main.js?v=15" defer></script>
+</body>
+</html>
