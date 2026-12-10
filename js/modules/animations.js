@@ -10,7 +10,6 @@ const STAGGER = [
   '.rubros',
   '.work-list',
   '.steps',
-  '.plans',
   '.about-text',
   '.faq',
   '.site-footer .container'
@@ -20,7 +19,6 @@ const STAGGER = [
 const SINGLE = [
   '#proceso .h2',
   '#proceso .section-intro',
-  '#precios .h2',
   '.faq-layout > .h2',
   '.revision',
   '.about-photo',

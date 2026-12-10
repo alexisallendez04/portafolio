@@ -157,22 +157,6 @@
 .revision-row .btn { flex: 1 1 auto; }
 .form-hint { font-size: 13px; color: var(--ink-3); }
 
-/* ---------- Precios ---------- */
-.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-.plan {
-  border: 1px solid var(--line); border-radius: var(--radius); padding: 36px;
-  display: flex; flex-direction: column; gap: 18px;
-}
-.plan-kicker { font-size: 14px; color: var(--ink-3); }
-.plan h3 { font-family: var(--serif); font-weight: 400; font-size: 30px; }
-.plan-price { font-size: 18px; }
-.plan ul { list-style: disc; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: var(--ink-2); flex: 1; }
-.plan .btn { align-self: flex-start; }
-.plan-featured { background: var(--ink); border-color: var(--ink); color: #F3F4F6; }
-.plan-featured .plan-kicker { color: var(--dark-muted); }
-.plan-featured ul { color: #D1D5DB; }
-.plans-note { margin-top: 24px; font-size: 14px; color: var(--ink-3); }
-
 /* ---------- Sobre mí ---------- */
 .about { display: flex; flex-wrap: wrap; gap: 64px; align-items: center; }
 .about-photo {
@@ -204,6 +188,5 @@
 /* ---------- Ajustes de celular ---------- */
 @media (max-width: 560px) {
   .actions .btn { flex: 1 1 100%; }
-  .plan { padding: 28px 22px; }
   .about { gap: 36px; }
 }

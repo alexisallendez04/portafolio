@@ -17,5 +17,4 @@ initProjects();
 initAnimations();
 
 /* ---------- Datos que cambian ---------- */
-document.querySelectorAll('[data-cupo]').forEach((el) => { el.textContent = CONFIG.proximoCupo; });
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });

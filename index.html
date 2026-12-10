@@ -7,19 +7,20 @@
   <meta name="description" content="Webs para abogados, contadores, salud, inmobiliarias y negocios de servicios. Estudio a tu competencia antes de diseñar para que te encuentren en Google, te elijan y te escriban por WhatsApp.">
   <meta name="author" content="Alexis Allendez">
   <meta name="theme-color" content="#0B0F14">
-  <link rel="canonical" href="https://www.alexisallendez.com/">
+  <link rel="canonical" href="https://portafolio-oszd.netlify.app/">
 
   <!-- Open Graph: así se ve el link cuando lo compartís por WhatsApp -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
-  <meta property="og:url" content="https://www.alexisallendez.com/">
+  <meta property="og:url" content="https://portafolio-oszd.netlify.app/">
   <meta property="og:title" content="Webs que hacen que te encuentren, te elijan y te escriban">
-  <meta property="og:description" content="Diseño web para profesionales y negocios, con estudio de tu competencia incluido. Landing desde USD 250.">
-  <!-- TODO: crear una imagen de 1200×630 para compartir -->
-  <meta property="og:image" content="https://www.alexisallendez.com/assets/img/og-image.jpg">
+  <meta property="og:description" content="Diseño web para profesionales y negocios, con estudio de tu competencia incluido.">
+  <meta property="og:image" content="https://portafolio-oszd.netlify.app/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="assets/img/icons/logo.png">
+  <link rel="icon" href="assets/img/icons/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,30 +52,24 @@
     "@graph": [
       {
         "@type": "ProfessionalService",
-        "@id": "https://www.alexisallendez.com/#servicio",
+        "@id": "https://portafolio-oszd.netlify.app/#servicio",
         "name": "Alexis Allendez — Diseño y desarrollo web",
-        "url": "https://www.alexisallendez.com/",
-        "image": "https://www.alexisallendez.com/assets/img/icons/logo.png",
-        "email": "contacto@alexisallendez.com",
+        "url": "https://portafolio-oszd.netlify.app/",
+        "image": "https://portafolio-oszd.netlify.app/assets/img/og-image.jpg",
         "telephone": "+54 266 402-2762",
         "areaServed": "AR",
         "address": { "@type": "PostalAddress", "addressRegion": "San Luis", "addressCountry": "AR" },
-        "priceRange": "USD 250 - USD 400",
-        "founder": { "@type": "Person", "name": "Alexis Allendez" },
-        "makesOffer": [
-          { "@type": "Offer", "name": "Landing profesional", "priceCurrency": "USD", "price": "250" },
-          { "@type": "Offer", "name": "Web institucional", "priceCurrency": "USD", "price": "400" }
-        ]
+        "founder": { "@type": "Person", "name": "Alexis Allendez" }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           { "@type": "Question", "name": "¿El dominio y la web quedan a mi nombre?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. El dominio se registra a tu nombre y te entrego todos los accesos." } },
           { "@type": "Question", "name": "¿Necesito web si ya tengo Instagram?", "acceptedAnswer": { "@type": "Answer", "text": "Instagram no es tuyo y no aparece cuando alguien busca tu servicio en Google. La web es tu lugar propio: te encuentran, te comparan y te escriben." } },
-          { "@type": "Question", "name": "¿Por qué no una plantilla de USD 100?", "acceptedAnswer": { "@type": "Answer", "text": "Porque una plantilla te hace ver igual que tu competencia. Tu web se arma después de estudiar a tu competencia y a tu cliente, para darle una razón concreta para elegirte a vos." } },
+          { "@type": "Question", "name": "¿Por qué no usar una plantilla?", "acceptedAnswer": { "@type": "Answer", "text": "Porque una plantilla te hace ver igual que tu competencia. Tu web se arma después de estudiar a tu competencia y a tu cliente, para darle una razón concreta para elegirte a vos." } },
           { "@type": "Question", "name": "¿Tengo que escribir yo los textos?", "acceptedAnswer": { "@type": "Answer", "text": "No. Los escribo a partir del formulario y del material que me compartas, y los revisás antes de publicar." } },
           { "@type": "Question", "name": "¿Qué pasa con la confidencialidad de las consultas?", "acceptedAnswer": { "@type": "Answer", "text": "El formulario no guarda datos en ninguna base: la consulta llega directo a tu WhatsApp o a tu correo." } },
-          { "@type": "Question", "name": "¿Cómo se paga?", "acceptedAnswer": { "@type": "Answer", "text": "Un anticipo para empezar y el resto al entregar, con todo lo que incluye por escrito. Los precios están en dólares y podés pagar en pesos al tipo de cambio del día de pago." } },
+          { "@type": "Question", "name": "¿Cómo se paga?", "acceptedAnswer": { "@type": "Answer", "text": "Un anticipo para empezar y el resto al entregar, con todo lo que incluye por escrito." } },
           { "@type": "Question", "name": "¿Trabajás con mi rubro y mi ciudad?", "acceptedAnswer": { "@type": "Answer", "text": "Trabajo con profesionales y negocios de servicios de todo el país, y todo el proceso es a distancia." } }
         ]
       }
@@ -101,7 +96,6 @@
       <nav id="menu" class="site-nav" aria-label="Principal">
         <a href="#trabajos">Trabajos</a>
         <a href="#proceso">Cómo trabajo</a>
-        <a href="#precios">Precios</a>
         <a href="#preguntas">Preguntas</a>
         <a class="btn btn-dark btn-sm" data-wa="Hola Alexis, vi tu web y quiero consultar por un sitio" href="https://wa.me/542664022762">Escribime</a>
       </nav>
@@ -124,8 +118,7 @@
 
       <dl class="stats">
         <div><dt>Incluido</dt><dd>estudio de tu competencia en cada proyecto</dd></div>
-        <!-- TODO: medí tus sitios en pagespeed.web.dev (celular) y poné el puntaje real -->
-        <div><dt>[95+]</dt><dd>puntaje de velocidad en celular</dd></div>
+        <div><dt>A medida</dt><dd>cada web se diseña desde cero, sin plantillas</dd></div>
         <div><dt>Directo</dt><dd>hablás siempre conmigo, sin intermediarios</dd></div>
         <div><dt>Tuyo</dt><dd>dominio y accesos a tu nombre</dd></div>
       </dl>
@@ -170,7 +163,7 @@
             <li role="presentation">
               <a class="work-tab" id="tab-jose" href="#caso-jose" role="tab" aria-controls="caso-jose" aria-selected="false" tabindex="-1">
                 <span class="work-num">02</span>
-                <span class="work-meta"><span class="work-name">José Guerineau</span><span class="work-role">Contador · Contable e impositivo · [ciudad]</span></span>
+                <span class="work-meta"><span class="work-name">José Guerineau</span><span class="work-role">Contador · Contable e impositivo · CABA</span></span>
                 <span class="work-arrow" aria-hidden="true">→</span>
               </a>
             </li>
@@ -206,12 +199,7 @@
               <ul class="chips">
                 <li>SEO local en 6 ciudades</li>
                 <li>Consulta guiada a WhatsApp</li>
-                <li>[Lighthouse móvil: 00]</li>
               </ul>
-              <blockquote class="quote">
-                <p>[Pedile a Gabriela dos líneas sobre cómo le cambió la forma de recibir consultas.]</p>
-                <footer>— Gabriela Catania, abogada en Cariló</footer>
-              </blockquote>
               <p class="case-links">
                 <a href="https://gabrielacatania.com/" target="_blank" rel="noopener">Visitar el sitio <span aria-hidden="true">↗</span></a>
               </p>
@@ -220,49 +208,45 @@
             <!-- CASO 02 -->
             <article id="caso-jose" class="case" role="tabpanel" aria-labelledby="tab-jose">
               <figure class="case-shot">
-                <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>[dominio]</em></div>
+                <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
                 <img src="assets/img/projects/jose.webp" alt="Página de inicio del sitio de José Guerineau, contador" width="1280" height="607" loading="lazy" decoding="async">
               </figure>
               <h3 class="case-title">José Guerineau <span>· contador</span></h3>
               <div class="case-grid">
-                <div><h4>El punto de partida</h4><p>[Qué problema tenía antes: dependía del boca a boca, no aparecía en Google, recibía consultas desordenadas…]</p></div>
-                <div><h4>La solución</h4><p>[Estructura, textos, SEO y forma de contacto.]</p></div>
+                <div><h4>El enfoque</h4><p>Una web que le habla a empresas, profesionales y emprendedores desde sus problemas concretos (“¿Te suena alguna de estas situaciones?”) y muestra por qué confiar: contador matriculado, más de 7 años de experiencia y atención personalizada.</p></div>
+                <div><h4>Qué incluye</h4><p>Servicios contables, impositivos, societarios y de comercio exterior, un camino de tres pasos para empezar, testimonios y preguntas frecuentes.</p></div>
               </div>
-              <ul class="chips"><li>[Resultado 1]</li><li>[Resultado 2]</li><li>[Lighthouse móvil: 00]</li></ul>
-              <blockquote class="quote"><p>[Testimonio de José]</p><footer>— José Guerineau, contador</footer></blockquote>
-              <p class="case-links"><a href="#" target="_blank" rel="noopener">Visitar el sitio <span aria-hidden="true">↗</span></a></p>
+              <ul class="chips"><li>Atención en CABA y online</li><li>Empezar en 3 pasos</li><li>Preguntas frecuentes</li></ul>
             </article>
 
             <!-- CASO 03 -->
             <article id="caso-milagros" class="case" role="tabpanel" aria-labelledby="tab-milagros">
               <figure class="case-shot">
-                <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>[dominio]</em></div>
+                <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>estudiomilagrosperez.com</em></div>
                 <img src="assets/img/projects/milagros.webp" alt="Página de inicio del sitio de Milagros Perez, contadora" width="1280" height="612" loading="lazy" decoding="async">
               </figure>
               <h3 class="case-title">Milagros Perez <span>· contadora</span></h3>
               <div class="case-grid">
-                <div><h4>El punto de partida</h4><p>[Qué problema tenía antes.]</p></div>
-                <div><h4>La solución</h4><p>[Qué hiciste.]</p></div>
+                <div><h4>El enfoque</h4><p>Un estudio contable 100% digital para emprendedores, independientes, comercios y PyMEs de Gran Buenos Aires y CABA, con un mensaje claro: que lo impositivo deje de ser un problema.</p></div>
+                <div><h4>Qué incluye</h4><p>Servicios separados por tipo de cliente (monotributistas, responsables inscriptos, sociedades y trámites puntuales), un proceso de tres pasos y consulta directa por WhatsApp.</p></div>
               </div>
-              <ul class="chips"><li>[Resultado 1]</li><li>[Resultado 2]</li><li>[Lighthouse móvil: 00]</li></ul>
-              <blockquote class="quote"><p>[Testimonio de Milagros]</p><footer>— Milagros Perez, contadora</footer></blockquote>
-              <p class="case-links"><a href="#" target="_blank" rel="noopener">Visitar el sitio <span aria-hidden="true">↗</span></a></p>
+              <ul class="chips"><li>Servicios por tipo de cliente</li><li>Atención 100% digital</li><li>Consulta por WhatsApp</li></ul>
+              <p class="case-links"><a href="https://estudiomilagrosperez.com/" target="_blank" rel="noopener">Visitar el sitio <span aria-hidden="true">↗</span></a></p>
             </article>
 
             <!-- CASO 04 -->
             <article id="caso-leonardo" class="case" role="tabpanel" aria-labelledby="tab-leonardo">
               <figure class="case-shot">
-                <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>[dominio]</em></div>
+                <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>lgyaestudio.com.ar</em></div>
                 <img src="assets/img/projects/leonardo.webp" alt="Página de inicio del sitio de Leonardo Guastalegname, abogado" width="1280" height="609" loading="lazy" decoding="async">
               </figure>
               <h3 class="case-title">Leonardo Guastalegname <span>· abogado</span></h3>
               <div class="case-grid">
-                <div><h4>El punto de partida</h4><p>[Qué problema tenía antes.]</p></div>
-                <div><h4>La solución</h4><p>[Qué hiciste.]</p></div>
+                <div><h4>El enfoque</h4><p>Un estudio jurídico especializado en Derecho Penal y Accidentes de Tránsito, con atención en San Justo (PBA), San Nicolás (CABA) y de forma virtual. El mensaje: la protección de tus derechos empieza desde el primer momento.</p></div>
+                <div><h4>Qué incluye</h4><p>Un sitio de siete páginas, con una página propia para cada área de práctica, el estudio, testimonios, preguntas frecuentes y consulta por WhatsApp o formulario.</p></div>
               </div>
-              <ul class="chips"><li>[Resultado 1]</li><li>[Resultado 2]</li><li>[Lighthouse móvil: 00]</li></ul>
-              <blockquote class="quote"><p>[Testimonio de Leonardo]</p><footer>— Leonardo Guastalegname, abogado</footer></blockquote>
-              <p class="case-links"><a href="#" target="_blank" rel="noopener">Visitar el sitio <span aria-hidden="true">↗</span></a></p>
+              <ul class="chips"><li>Una página por área</li><li>7 páginas</li><li>Consulta por WhatsApp o formulario</li></ul>
+              <p class="case-links"><a href="https://www.lgyaestudio.com.ar/" target="_blank" rel="noopener">Visitar el sitio <span aria-hidden="true">↗</span></a></p>
             </article>
 
           </div>
@@ -304,53 +288,6 @@
       </div>
     </section>
 
-    <!-- ============ PRECIOS ============ -->
-    <section id="precios" class="section section-white section-bordered">
-      <div class="container">
-        <h2 class="h2 h2-spaced">Precios claros, sin sorpresas.</h2>
-        <div class="plans">
-          <article class="plan">
-            <p class="plan-kicker">Para empezar a recibir consultas</p>
-            <h3>Landing profesional</h3>
-            <p class="plan-price">desde <strong>USD 250</strong></p>
-            <ul>
-              <li>Una página pensada para que te escriban por WhatsApp</li>
-              <li>Impecable en el celular, que es donde te buscan</li>
-              <li>Preparada para que Google te muestre en tu ciudad</li>
-              <li>Estudio de tu competencia y textos incluidos</li>
-            </ul>
-            <a class="btn btn-outline" data-wa="Hola Alexis, me interesa la landing profesional" href="https://wa.me/542664022762">Quiero mi landing</a>
-          </article>
-
-          <article class="plan plan-featured">
-            <p class="plan-kicker">El más elegido</p>
-            <h3>Web institucional</h3>
-            <p class="plan-price">desde <strong>USD 400</strong></p>
-            <ul>
-              <li>Hasta 5 secciones: cada servicio con su propio espacio</li>
-              <li>Testimonios, equipo y preguntas frecuentes que generan confianza</li>
-              <li>Te encuentran en Google por lo que hacés y por dónde trabajás</li>
-              <li>Estudio de tu competencia y textos incluidos</li>
-            </ul>
-            <a class="btn btn-light" data-wa="Hola Alexis, me interesa la web institucional" href="https://wa.me/542664022762">Quiero mi web</a>
-          </article>
-
-          <article class="plan">
-            <p class="plan-kicker">Para que no tengas que pensar en tu web</p>
-            <h3>Mantenimiento</h3>
-            <p class="plan-price"><strong>[USD 00]</strong> por mes</p>
-            <ul>
-              <li>Hosting y dominio renovados a tiempo</li>
-              <li>Cambios de textos y novedades cuando los necesites</li>
-              <li>Informe mensual con las consultas que llegaron</li>
-            </ul>
-            <a class="btn btn-outline" data-wa="Hola Alexis, quiero consultar por el mantenimiento" href="https://wa.me/542664022762">Consultar</a>
-          </article>
-        </div>
-        <p class="plans-note">Precios en dólares. Podés pagar en pesos al tipo de cambio del día de pago.</p>
-      </div>
-    </section>
-
     <!-- ============ SOBRE MÍ ============ -->
     <section id="sobre-mi" class="container section about">
       <figure class="about-photo">
@@ -358,8 +295,8 @@
       </figure>
       <div class="about-text">
         <h2 class="h2">Hola, soy Alexis.</h2>
-        <p>[Dos o tres líneas sobre vos: por qué te especializaste en profesionales y negocios de servicios, desde dónde trabajás y qué te importa de cada proyecto.]</p>
-        <p>Trabajo solo, y eso es una ventaja: no hay intermediarios ni mensajes que se pierden. Hablás siempre conmigo, que estudio tu mercado, escribo los textos, diseño y publico tu web. En TikTok cuento cómo lo hago y reviso webs de seguidores: <a href="https://www.tiktok.com/@[tu-usuario]" target="_blank" rel="noopener">[@tu usuario]</a>.</p>
+        <p>Diseño y desarrollo webs desde San Luis para profesionales y negocios de servicios de todo el país. Antes de diseñar me tomo el tiempo de entender tu negocio y a tu competencia, porque una web linda no alcanza: tiene que hacer que te elijan.</p>
+        <p>Trabajo solo, y eso es una ventaja: no hay intermediarios ni mensajes que se pierden. Hablás siempre conmigo, que estudio tu mercado, escribo los textos, diseño y publico tu web.</p>
       </div>
     </section>
 
@@ -370,10 +307,10 @@
         <div class="faq">
           <details><summary>¿El dominio y la web quedan a mi nombre?</summary><p>Sí. El dominio se registra a tu nombre y te entrego todos los accesos.</p></details>
           <details><summary>¿Necesito web si ya tengo Instagram?</summary><p>Instagram no es tuyo y no aparece cuando alguien busca tu servicio en Google. La web es tu lugar propio: te encuentran, te comparan y te escriben.</p></details>
-          <details><summary>¿Por qué no una plantilla de USD 100?</summary><p>Porque una plantilla te hace ver igual que tu competencia. Tu web se arma después de estudiar a tu competencia y a tu cliente, para darle una razón concreta para elegirte a vos.</p></details>
+          <details><summary>¿Por qué no usar una plantilla?</summary><p>Porque una plantilla te hace ver igual que tu competencia. Tu web se arma después de estudiar a tu competencia y a tu cliente, para darle una razón concreta para elegirte a vos.</p></details>
           <details><summary>¿Tengo que escribir yo los textos?</summary><p>No. Los escribo a partir del formulario y del material que me compartas, y los revisás antes de publicar.</p></details>
           <details><summary>¿Qué pasa con la confidencialidad de las consultas?</summary><p>El formulario no guarda datos en ninguna base: la consulta llega directo a tu WhatsApp o a tu correo.</p></details>
-          <details><summary>¿Cómo se paga?</summary><p>Un anticipo para empezar y el resto al entregar, con todo lo que incluye por escrito. Los precios están en dólares y podés pagar en pesos al tipo de cambio del día de pago. [Transferencia o Mercado Pago.]</p></details>
+          <details><summary>¿Cómo se paga?</summary><p>Un anticipo para empezar y el resto al entregar, con todo lo que incluye por escrito.</p></details>
           <details><summary>¿Trabajás con mi rubro y mi ciudad?</summary><p>Trabajo con profesionales y negocios de servicios de todo el país, y todo el proceso es a distancia. Por ejemplo, la web de un estudio jurídico de Cariló.</p></details>
         </div>
       </div>
@@ -387,9 +324,8 @@
       <h2 class="cta-title">Cada día que no aparecés en Google, esa consulta se la lleva otro.</h2>
       <div class="actions">
         <a class="btn btn-light" data-wa="Hola Alexis, quiero una web para mi negocio" href="https://wa.me/542664022762">Escribime por WhatsApp</a>
-        <a class="btn btn-ghost" href="mailto:contacto@alexisallendez.com">contacto@alexisallendez.com</a>
       </div>
-      <p class="cta-note">Respondo en el día hábil · Próximo cupo: <span data-cupo>[mes]</span></p>
+      <p class="cta-note">Respondo en el día hábil.</p>
       <div class="footer-bottom">
         <span>© <span data-year>2026</span> Alexis Allendez</span>
         <span>Hecho a mano con HTML, CSS y JavaScript</span>
