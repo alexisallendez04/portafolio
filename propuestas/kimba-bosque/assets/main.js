@@ -19,7 +19,7 @@
   const ALTA = { from: "12-15", to: "03-15", minNights: 7, checkinDays: [6, 0] }; // sábado y domingo
   const IMG = "assets/img/cab/";
   const CABINS = [
-    { id: "fungi", name: "Fungi", cap: 6, rooms: 2, floor: "Planta baja", baths: 1,
+    { id: "fungi", name: "Fungi", cap: 4, rooms: 2, floor: "Planta baja", baths: 1,
       lead: "Una casa en planta baja súper cómoda. Sus dos habitaciones se conectan por un baño con techo transparente desde donde vas a ver las copas de los árboles.",
       high: ["Baño con techo transparente para mirar el bosque", "Habitación matrimonial", "Habitación en suite con dos camas literas", "Mesa del comedor hecha a mano con madera local", "Cochera con parrilla cubierta"],
       imgs: ["fungi-1", "fungi-2", "fungi-3", "fungi-4", "fungi-5", "fungi-6", "fungi-7"],
