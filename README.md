@@ -44,6 +44,15 @@ npx http-server -p 5500 -c-1
 
 y abrir http://localhost:5500. También sirve la extensión Live Server de VS Code.
 
+## Publicación
+
+El sitio se publica en Vercel desde la rama `main`, en https://alexisallendez.com.ar.
+Si cambia el dominio, actualizar las URLs de `index.html` (canonical, Open Graph y datos estructurados),
+`robots.txt`, `sitemap.xml` y la vista previa de cada demo en `propuestas/`.
+
+Las demos de `propuestas/` no se enlazan desde el portafolio ni van en el sitemap, y llevan `noindex`:
+solo se llega a ellas con el link, por ejemplo https://alexisallendez.com.ar/propuestas/kimba-bosque/.
+
 ## Agregar un trabajo
 
 1. Guardar la captura en `assets/img/projects/` (ideal: WebP, 1280 px de ancho).
