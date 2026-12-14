@@ -18,7 +18,7 @@ css/
 js/
   main.js                  punto de entrada (importa los módulos)
   modules/
-    config.js              número de WhatsApp y próximo cupo
+    config.js              número de WhatsApp
     whatsapp.js            links y formulario a WhatsApp
     navigation.js          menú en celular
     projects.js            pestañas de Trabajos
@@ -29,6 +29,10 @@ assets/
     icons/                 favicon (favicon.svg)
     profile/               foto personal (alexis.webp, 840×1050)
   fonts/  docs/  videos/
+demos/                     demos ocultas para clientes (no se enlazan; ver Publicación)
+  kimba-bosque/            propuesta de rediseño de Kimba Bosque
+robots.txt  sitemap.xml    para buscadores (sin las demos)
+vercel.json                redirige los links viejos /propuestas/ a /demos/
 ```
 
 Los CSS se cargan en este orden desde `index.html`: variables → reset → style → components.
@@ -48,10 +52,10 @@ y abrir http://localhost:5500. También sirve la extensión Live Server de VS Co
 
 El sitio se publica en Vercel desde la rama `main`, en https://alexisallendez.com.ar.
 Si cambia el dominio, actualizar las URLs de `index.html` (canonical, Open Graph y datos estructurados),
-`robots.txt`, `sitemap.xml` y la vista previa de cada demo en `propuestas/`.
+`robots.txt`, `sitemap.xml` y la vista previa de cada demo en `demos/`.
 
-Las demos de `propuestas/` no se enlazan desde el portafolio ni van en el sitemap, y llevan `noindex`:
-solo se llega a ellas con el link, por ejemplo https://alexisallendez.com.ar/propuestas/kimba-bosque/.
+Las demos no se enlazan desde el portafolio ni van en el sitemap, y llevan `noindex`:
+solo se llega a ellas con el link, por ejemplo https://alexisallendez.com.ar/demos/kimba-bosque/.
 
 ## Agregar un trabajo
 
