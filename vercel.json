@@ -1,5 +1,6 @@
 {
   "redirects": [
+    { "source": "/propuestas/:path*/", "destination": "/demos/:path*/", "permanent": true },
     { "source": "/propuestas/:path*", "destination": "/demos/:path*", "permanent": true }
   ]
 }
