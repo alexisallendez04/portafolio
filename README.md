@@ -31,6 +31,7 @@ assets/
   fonts/  docs/  videos/
 demos/                     demos ocultas para clientes (no se enlazan; ver Publicación)
   kimba-bosque/            propuesta de rediseño de Kimba Bosque
+  sirenas/                 propuesta para Cabañas Las Sirenas
 robots.txt  sitemap.xml    para buscadores (sin las demos)
 vercel.json                redirige los links viejos /propuestas/ a /demos/
 ```
